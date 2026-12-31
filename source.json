@@ -1,0 +1,41 @@
+{
+  "name": "Media-Hub 官方源",
+  "identifier": "com.kkaiz1.mediahub.source",
+  "subtitle": "抖音 / 小红书 / 微博 / B站 / 快手 无水印提取 & 迅雷云盘助手",
+  "description": "Media-Hub 原生 SwiftUI iOS 客户端官方更新源，支持 SideStore / AltStore / Feather 一键在线覆盖更新。",
+  "iconURL": "https://raw.githubusercontent.com/kkAiz1/media-hub-releases/main/icon.png",
+  "website": "https://github.com/kkAiz1/media-hub-releases",
+  "tintColor": "#007AFF",
+  "apps": [
+    {
+      "name": "Media-Hub",
+      "bundleIdentifier": "com.kkaiz1.mediahub",
+      "developerName": "kkAiz1",
+      "subtitle": "5平台无水印提取 · 静默存相册 · 迅雷云盘 · 追更订阅",
+      "localizedDescription": "完全脱离电脑独立运行的原生 SwiftUI 媒体助手：支持抖音/小红书/微博/B站/快手无水印原图与视频解析、PhotoKit 静默批量存相册、原生系统分享菜单扩展、内置 Safari 博主主页与我的关注拉取、PikPak 分享浏览与迅雷云盘直传。",
+      "iconURL": "https://raw.githubusercontent.com/kkAiz1/media-hub-releases/main/icon.png",
+      "tintColor": "#007AFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.3.0",
+          "buildVersion": "1",
+          "date": "2026-12-31T14:30:00+08:00",
+          "localizedDescription": "首个原生 SwiftUI iOS 正式版：5平台免电脑直连解析、PhotoKit 静默存相册、原生系统分享扩展、内置 Safari 主页与关注拉取、三平台折叠追更、PikPak 浏览、迅雷云盘双模式、App 内一键在线更新与规则热更新。",
+          "downloadURL": "https://github.com/kkAiz1/media-hub-releases/releases/download/v3.3.0/MediaHub.ipa",
+          "size": 1716569,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "创建「Media-Hub」专属相册并静默保存提取的高清原图与无水印视频。",
+          "NSPhotoLibraryAddUsageDescription": "将提取的无水印图片与视频保存到系统相册。",
+          "NSLocalNetworkUsageDescription": "连接局域网或 Tailscale 上的 OpenList 迅雷云盘或电脑端伴侣服务。"
+        }
+      }
+    }
+  ],
+  "news": []
+}
