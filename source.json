@@ -18,6 +18,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.3.1",
+          "buildVersion": "2",
+          "date": "2026-12-31T18:10:00+08:00",
+          "localizedDescription": "真机实测全面打磨版：修复网格长图/横图叠图（统一 3:4 比例）、默认清爽浅色主题、全 App 弹簧丝滑分段动效、修复小红书同步关注昵称、微博 4 项细节优化、迅雷云库缩略图与左右滑动连看。",
+          "downloadURL": "https://github.com/kkAiz1/media-hub-releases/releases/download/v3.3.1/MediaHub.ipa",
+          "size": 1801129,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.3.0",
           "buildVersion": "1",
           "date": "2026-12-31T14:30:00+08:00",
